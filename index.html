@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#121d34">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="TracePilot 智能体运营分析演示。探索零售运营助手的使用趋势、任务表现和模拟会话，追溯问题并完成人工复核。">
+  <title>TracePilot · 智能体运营中心</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">跳到主内容</a>
+  <aside id="sidebar" aria-label="侧栏"></aside>
+  <div id="shell">
+    <header id="top"></header>
+    <main id="workspace" tabindex="-1">
+      <noscript>请启用 JavaScript 来查看模拟数据与会话。</noscript>
+    </main>
+  </div>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
